@@ -1,8 +1,8 @@
 // src/services/serviceProducts.tsx
 import axios from 'axios';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/fr/api';
-
+const API_URL = import.meta.env.VITE_API_URL || 'https://alitapis.com/fr/api';
+console.log("API_URL utilisée :", API_URL)
 // src/services/serviceProducts.tsx
 export interface ProductImage {
   id: number;
